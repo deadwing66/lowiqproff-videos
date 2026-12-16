@@ -4,4 +4,5 @@ Every video made by the auto-shorts pipeline, newest first.
 
 | Date | Title | Video | Notes |
 |---|---|---|---|
+| 2026-12-16 | The Pope Who Put A Corpse On Trial ⚰️ | [watch](videos/2026-12-16-cadaver-synod.mp4) | [notes](videos/2026-12-16-cadaver-synod.md) |
 | 2026-12-16 | The U-Boat That Flew A Red Cross Flag 🚩 | [watch](videos/2026-12-16-laconia.mp4) | [notes](videos/2026-12-16-laconia.md) |
