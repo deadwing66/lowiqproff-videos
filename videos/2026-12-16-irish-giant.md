@@ -23,3 +23,7 @@
 - https://www.stgeorges.nhs.uk/about/history/st-georges-hospital/the-tallest-man-in-england/ — Hunter boiled the body down in a large copper vat to recover the skeleton.
 - https://warwick.ac.uk/fac/arts/history/chmst/public_engagement/previous/irish_giant/thestory/ — Byrne had a reputation for excessive drinking and "drowned his sorrows" after the theft; Hunter "bribed a member of the funeral party and filled the coffin with rocks at an overnight stop".
 - https://www.npr.org/sections/health-shots/2017/03/13/514117230/the-saga-of-the-irish-giants-bones-dismays-medical-ethicists — ethics of retention; burial wishes.
+
+Posted 2026-12-18
+Instagram: https://www.instagram.com/reel/DhE2hVag-tm/
+YouTube: https://www.youtube.com/watch?v=pZKa6ZX3BiY
