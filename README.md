@@ -4,6 +4,7 @@ Every video made by the auto-shorts pipeline, newest first.
 
 | Date | Title | Video | Notes |
 |---|---|---|---|
+| 2026-12-19 | The Emperor Who Rode Home Dead 🐟 | [watch](videos/2026-12-19-qin-fish.mp4) | [notes](videos/2026-12-19-qin-fish.md) |
 | 2026-12-18 | The Monk Who Wouldn't Die ☠️ | [watch](videos/2026-12-19-rasputin.mp4) | [notes](videos/2026-12-19-rasputin.md) |
 | 2026-12-18 | The Thief Who Made The Mona Lisa Famous 🖼️ | [watch](videos/2026-12-18-mona-lisa-thief.mp4) | [notes](videos/2026-12-18-mona-lisa-thief.md) |
 | 2026-12-17 | The Whale That Sank A Ship On Purpose 🐋 | [watch](videos/2026-12-17-essex.mp4) | [notes](videos/2026-12-17-essex.md) |
