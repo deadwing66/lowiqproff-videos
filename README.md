@@ -1,0 +1,20 @@
+# lowiqproff videos
+
+Every video made by the auto-shorts pipeline, newest first.
+
+| Date | Title | Video | Notes |
+|---|---|---|---|
+| 2026-12-22 | The Necklace That Ruined Marie Antoinette 💎 | [watch](videos/2026-12-23-diamond-necklace.mp4) | [notes](videos/2026-12-23-diamond-necklace.md) |
+| 2026-12-22 | The Husband Who Came Home Twice 🚪 | [watch](videos/2026-12-22-martin-guerre.mp4) | [notes](videos/2026-12-22-martin-guerre.md) |
+| 2026-12-21 | The Fugitive Caught By A Radio Message 📡 | [watch](videos/2026-12-22-crippen.mp4) | [notes](videos/2026-12-22-crippen.md) |
+| 2026-12-21 | The Man Who Bought The Roman Empire 💰 | [watch](videos/2026-12-21-julianus.mp4) | [notes](videos/2026-12-21-julianus.md) |
+| 2026-12-20 | The Soldier Who Fought WWII Until 1974 ⚔️ | [watch](videos/2026-12-21-onoda.mp4) | [notes](videos/2026-12-21-onoda.md) |
+| 2026-12-19 | The Emperor Who Rode Home Dead 🐟 | [watch](videos/2026-12-19-qin-fish.mp4) | [notes](videos/2026-12-19-qin-fish.md) |
+| 2026-12-18 | The Monk Who Wouldn't Die ☠️ | [IG](https://www.instagram.com/reel/DhNqGNuhUOL/) · [YT](https://www.youtube.com/watch?v=jdKgq8qwH0A) | [notes](videos/2026-12-19-rasputin.md) |
+| 2026-12-18 | The Thief Who Made The Mona Lisa Famous 🖼️ | [IG](https://www.instagram.com/reel/DhMk5xYOEXF/) · [YT](https://www.youtube.com/watch?v=n8emk5A2Qxw) | [notes](videos/2026-12-18-mona-lisa-thief.md) |
+| 2026-12-17 | The Whale That Sank A Ship On Purpose 🐋 | [IG](https://www.instagram.com/reel/DhLFO0PRJhV/) · [YT](https://www.youtube.com/watch?v=n4S1XnOdXnU) | [notes](videos/2026-12-17-essex.md) |
+| 2026-12-17 | The Shipwreck Where The Rescue Was The Real Danger 🏝️ | [IG](https://www.instagram.com/reel/DhHbTioByUh/) · [YT](https://www.youtube.com/watch?v=0hzyKvC31-c) | [notes](videos/2026-12-17-batavia.md) |
+| 2026-12-17 | The President His Doctors Killed 🩺 | [IG](https://www.instagram.com/reel/DhF7tQ1hjXR/) · [YT](https://www.youtube.com/watch?v=1At6dnreAL0) | [notes](videos/2026-12-17-garfield.md) |
+| 2026-12-16 | The Giant Who Begged To Be Buried At Sea 🦴 | [IG](https://www.instagram.com/reel/DhE2hVag-tm/) · [YT](https://www.youtube.com/watch?v=pZKa6ZX3BiY) | [notes](videos/2026-12-16-irish-giant.md) |
+| 2026-12-16 | The Pope Who Put A Corpse On Trial ⚰️ | [IG](https://www.instagram.com/reel/DhCSHZjBgxt/) · [YT](https://www.youtube.com/watch?v=oNAvRNyUjK8) | [notes](videos/2026-12-16-cadaver-synod.md) |
+| 2026-12-16 | The U-Boat That Flew A Red Cross Flag 🚩 | [IG](https://www.instagram.com/reel/DhBA0Deh2VD/) · [YT](https://www.youtube.com/watch?v=_S5zg3g_JWw) | [notes](videos/2026-12-16-laconia.md) |
