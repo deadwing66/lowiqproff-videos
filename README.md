@@ -4,6 +4,7 @@ Every video made by the auto-shorts pipeline, newest first.
 
 | Date | Title | Video | Notes |
 |---|---|---|---|
+| 2026-12-23 | The Funhouse Dummy That Was A Real Outlaw 🎪 | [watch](videos/2026-12-23-mccurdy.mp4) | [notes](videos/2026-12-23-mccurdy.md) |
 | 2026-12-22 | The Necklace That Ruined Marie Antoinette 💎 | [watch](videos/2026-12-23-diamond-necklace.mp4) | [notes](videos/2026-12-23-diamond-necklace.md) |
 | 2026-12-22 | The Husband Who Came Home Twice 🚪 | [watch](videos/2026-12-22-martin-guerre.mp4) | [notes](videos/2026-12-22-martin-guerre.md) |
 | 2026-12-21 | The Fugitive Caught By A Radio Message 📡 | [watch](videos/2026-12-22-crippen.mp4) | [notes](videos/2026-12-22-crippen.md) |
