@@ -4,6 +4,7 @@ Every video made by the auto-shorts pipeline, newest first.
 
 | Date | Title | Video | Notes |
 |---|---|---|---|
+| 2026-12-25 | The Raft They Let Go 🌊 | [watch](videos/2026-12-25-medusa-raft.mp4) | [notes](videos/2026-12-25-medusa-raft.md) |
 | 2026-12-24 | The Hanged Woman Who Woke Up ⚰️ | [watch](videos/2026-12-24-anne-greene.mp4) | [notes](videos/2026-12-24-anne-greene.md) |
 | 2026-12-24 | The Seamstress The Arctic Couldn't Kill 🐾 | [watch](videos/2026-12-24-ada-blackjack.mp4) | [notes](videos/2026-12-24-ada-blackjack.md) |
 | 2026-12-23 | The Funhouse Dummy That Was A Real Outlaw 🎪 | [watch](videos/2026-12-23-mccurdy.mp4) | [notes](videos/2026-12-23-mccurdy.md) |
