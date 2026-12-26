@@ -24,3 +24,7 @@ See sources.md (Wikipedia x2, Palace of Versailles, History.com, Vizetelly on Pr
 
 ## Production
 - Voice: ElevenLabs connector, eleven_v4, one take per cue, about 799 credits. No re-voice.
+
+Posted:
+- instagram: https://www.instagram.com/reel/DhVXhlFTUvG/
+- youtube: https://www.youtube.com/watch?v=NTjJ9BV9B0A
