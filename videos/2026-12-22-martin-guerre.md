@@ -47,3 +47,7 @@
 - WIFE "It's you. You came home." / UNCLE "That man is not my nephew!" / MARTIN "I am Martin Guerre." - dramatised
 - MARTIN "No one is to blame but you." and WIFE "He's my husband. Or some devil in his skin." - shortened from Coras's reported speech, in translation; not presented as verbatim
 - The taps in the corridor are staging
+
+Posted:
+- instagram: https://www.instagram.com/reel/DhUTc1mhcby/
+- youtube: https://www.youtube.com/watch?v=XMyhIA72mgY
