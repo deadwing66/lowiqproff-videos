@@ -14,7 +14,7 @@ Every video made by the auto-shorts pipeline, newest first.
 | 2026-12-22 | The Necklace That Ruined Marie Antoinette 💎 | [watch](videos/2026-12-23-diamond-necklace.mp4) | [notes](videos/2026-12-23-diamond-necklace.md) |
 | 2026-12-22 | The Husband Who Came Home Twice 🚪 | [watch](videos/2026-12-22-martin-guerre.mp4) | [notes](videos/2026-12-22-martin-guerre.md) |
 | 2026-12-21 | The Fugitive Caught By A Radio Message 📡 | [watch](videos/2026-12-22-crippen.mp4) | [notes](videos/2026-12-22-crippen.md) |
-| 2026-12-21 | The Man Who Bought The Roman Empire 💰 | [watch](videos/2026-12-21-julianus.mp4) | [notes](videos/2026-12-21-julianus.md) |
+| 2026-12-21 | The Man Who Bought The Roman Empire 💰 | [IG](https://www.instagram.com/reel/DhRufZ1htNx/) · [YT](https://www.youtube.com/watch?v=o5uSBrhBFLQ) | [notes](videos/2026-12-21-julianus.md) |
 | 2026-12-20 | The Soldier Who Fought WWII Until 1974 ⚔️ | [IG](https://www.instagram.com/reel/DhQO1hMBoF3/) · [YT](https://www.youtube.com/watch?v=XSGtnwuhAQ4) | [notes](videos/2026-12-21-onoda.md) |
 | 2026-12-19 | The Emperor Who Rode Home Dead 🐟 | [IG](https://www.instagram.com/reel/DhPJxywhN2f/) · [YT](https://www.youtube.com/watch?v=WIu1sEx56RQ) | [notes](videos/2026-12-19-qin-fish.md) |
 | 2026-12-18 | The Monk Who Wouldn't Die ☠️ | [IG](https://www.instagram.com/reel/DhNqGNuhUOL/) · [YT](https://www.youtube.com/watch?v=jdKgq8qwH0A) | [notes](videos/2026-12-19-rasputin.md) |
