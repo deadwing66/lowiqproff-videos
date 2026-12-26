@@ -4,6 +4,7 @@ Every video made by the auto-shorts pipeline, newest first.
 
 | Date | Title | Video | Notes |
 |---|---|---|---|
+| 2026-12-26 | The Nazi Saboteur The FBI Didn't Believe ☎️ | [watch](videos/2026-12-26-dasch-saboteur.mp4) | [notes](videos/2026-12-26-dasch-saboteur.md) |
 | 2026-12-26 | The Diver Locked In With His Own Bomb 💣 | [watch](videos/2026-12-26-valiant-frogman.mp4) | [notes](videos/2026-12-26-valiant-frogman.md) |
 | 2026-12-25 | The Dead Prince Who Became Tsar 👑 | [watch](videos/2026-12-25-false-dmitry.mp4) | [notes](videos/2026-12-25-false-dmitry.md) |
 | 2026-12-25 | The Raft They Let Go 🌊 | [watch](videos/2026-12-25-medusa-raft.mp4) | [notes](videos/2026-12-25-medusa-raft.md) |
