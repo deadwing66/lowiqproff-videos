@@ -14,7 +14,7 @@ Every video made by the auto-shorts pipeline, newest first.
 | 2026-12-21 | The Fugitive Caught By A Radio Message 📡 | [watch](videos/2026-12-22-crippen.mp4) | [notes](videos/2026-12-22-crippen.md) |
 | 2026-12-21 | The Man Who Bought The Roman Empire 💰 | [watch](videos/2026-12-21-julianus.mp4) | [notes](videos/2026-12-21-julianus.md) |
 | 2026-12-20 | The Soldier Who Fought WWII Until 1974 ⚔️ | [watch](videos/2026-12-21-onoda.mp4) | [notes](videos/2026-12-21-onoda.md) |
-| 2026-12-19 | The Emperor Who Rode Home Dead 🐟 | [watch](videos/2026-12-19-qin-fish.mp4) | [notes](videos/2026-12-19-qin-fish.md) |
+| 2026-12-19 | The Emperor Who Rode Home Dead 🐟 | [IG](https://www.instagram.com/reel/DhPJxywhN2f/) · [YT](https://www.youtube.com/watch?v=WIu1sEx56RQ) | [notes](videos/2026-12-19-qin-fish.md) |
 | 2026-12-18 | The Monk Who Wouldn't Die ☠️ | [IG](https://www.instagram.com/reel/DhNqGNuhUOL/) · [YT](https://www.youtube.com/watch?v=jdKgq8qwH0A) | [notes](videos/2026-12-19-rasputin.md) |
 | 2026-12-18 | The Thief Who Made The Mona Lisa Famous 🖼️ | [IG](https://www.instagram.com/reel/DhMk5xYOEXF/) · [YT](https://www.youtube.com/watch?v=n8emk5A2Qxw) | [notes](videos/2026-12-18-mona-lisa-thief.md) |
 | 2026-12-17 | The Whale That Sank A Ship On Purpose 🐋 | [IG](https://www.instagram.com/reel/DhLFO0PRJhV/) · [YT](https://www.youtube.com/watch?v=n4S1XnOdXnU) | [notes](videos/2026-12-17-essex.md) |
