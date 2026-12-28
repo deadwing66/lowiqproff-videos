@@ -9,7 +9,7 @@ Every video made by the auto-shorts pipeline, newest first.
 | 2026-12-26 | The Diver Locked In With His Own Bomb 💣 | [watch](videos/2026-12-26-valiant-frogman.mp4) | [notes](videos/2026-12-26-valiant-frogman.md) |
 | 2026-12-25 | The Dead Prince Who Became Tsar 👑 | [watch](videos/2026-12-25-false-dmitry.mp4) | [notes](videos/2026-12-25-false-dmitry.md) |
 | 2026-12-25 | The Raft They Let Go 🌊 | [watch](videos/2026-12-25-medusa-raft.mp4) | [notes](videos/2026-12-25-medusa-raft.md) |
-| 2026-12-24 | The Hanged Woman Who Woke Up ⚰️ | [watch](videos/2026-12-24-anne-greene.mp4) | [notes](videos/2026-12-24-anne-greene.md) |
+| 2026-12-24 | The Hanged Woman Who Woke Up ⚰️ | [IG](https://www.instagram.com/reel/DhZc7V5MFtK/) · [YT](https://www.youtube.com/watch?v=0FH1amHE_-0) | [notes](videos/2026-12-24-anne-greene.md) |
 | 2026-12-24 | The Seamstress The Arctic Couldn't Kill 🐾 | [IG](https://www.instagram.com/reel/DhX8UaKszeM/) · [YT](https://www.youtube.com/watch?v=Mo72B7QkcUo) | [notes](videos/2026-12-24-ada-blackjack.md) |
 | 2026-12-23 | The Funhouse Dummy That Was A Real Outlaw 🎪 | [IG](https://www.instagram.com/reel/DhW4J_Hzk3Z/) · [YT](https://www.youtube.com/watch?v=uJcaR-eMlbI) | [notes](videos/2026-12-23-mccurdy.md) |
 | 2026-12-22 | The Necklace That Ruined Marie Antoinette 💎 | [IG](https://www.instagram.com/reel/DhVXhlFTUvG/) · [YT](https://www.youtube.com/watch?v=NTjJ9BV9B0A) | [notes](videos/2026-12-23-diamond-necklace.md) |
