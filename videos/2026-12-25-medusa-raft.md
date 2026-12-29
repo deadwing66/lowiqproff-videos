@@ -59,3 +59,7 @@ C = https://en.wikipedia.org/wiki/Hugues_Duroy_de_Chaumareys
 
 ## Dramatised lines
 - "Shall I let go?" / "No! No!" / "Saved! The brig is close upon us!" - lines reported by survivors in their book, translated and performed; not verbatim recordings.
+
+Posted:
+- instagram: https://www.instagram.com/reel/DhcBqPdSu-T/
+- youtube: https://www.youtube.com/watch?v=0AN7FbxgHvM
