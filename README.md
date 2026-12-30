@@ -4,6 +4,7 @@ Every video made by the auto-shorts pipeline, newest first.
 
 | Date | Title | Video | Notes |
 |---|---|---|---|
+| 2026-12-30 | The Parson Who Came For The Crown 👑 | [watch](videos/2026-12-30-colonel-blood.mp4) | [notes](videos/2026-12-30-colonel-blood.md) |
 | 2026-12-29 | He Stole A Gunboat With A Straw Hat 👒 | [watch](videos/2026-12-29-smalls.mp4) | [notes](videos/2026-12-29-smalls.md) |
 | 2026-12-28 | The German Who Asked The Enemy For Help 🏰 | [watch](videos/2026-12-28-castle-itter.mp4) | [notes](videos/2026-12-28-castle-itter.md) |
 | 2026-12-27 | The Cannibal Nobody Believed 🪓 | [watch](videos/2026-12-27-pearce.mp4) | [notes](videos/2026-12-27-pearce.md) |
