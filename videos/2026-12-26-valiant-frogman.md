@@ -37,3 +37,8 @@
 - MORGAN "What did you put under my ship?", "Then you can wait with it.", "Where is it?"
 - LUIGI "Soon, there will be an explosion." (paraphrase of Morgan's report)
 - PRINCE line is shortened from Morgan's recollection in [1] ("Come on Morgan, this is your show"); his name is left out to hold the reveal.
+
+Posted:
+- facebook: https://www.facebook.com/reel/1195127336774534/
+- instagram: https://www.instagram.com/reel/DhhLSP3J19e/
+- youtube: https://www.youtube.com/watch?v=1l8E6gI1Ki8
