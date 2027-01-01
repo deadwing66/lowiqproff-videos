@@ -4,6 +4,7 @@ Every video made by the auto-shorts pipeline, newest first.
 
 | Date | Title | Video | Notes |
 |---|---|---|---|
+| 2027-01-01 | The Pharaoh's Murder Took 3,000 Years To Solve 🔪 | [watch](videos/2027-01-01-ramesses.mp4) | [notes](videos/2027-01-01-ramesses.md) |
 | 2026-12-31 | The Trapper With No Name ❄️ | [watch](videos/2026-12-31-mad-trapper.mp4) | [notes](videos/2026-12-31-mad-trapper.md) |
 | 2026-12-31 | The Spy Catcher Who Was The Spy 🕵️ | [watch](videos/2026-12-31-redl.mp4) | [notes](videos/2026-12-31-redl.md) |
 | 2026-12-30 | The Prisoner Who Nearly Flew Himself Home ✈️ | [watch](videos/2026-12-30-von-werra.mp4) | [notes](videos/2026-12-30-von-werra.md) |
