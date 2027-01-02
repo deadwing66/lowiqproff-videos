@@ -12,7 +12,7 @@ Every video made by the auto-shorts pipeline, newest first.
 | 2026-12-29 | He Stole A Gunboat With A Straw Hat 👒 | [watch](videos/2026-12-29-smalls.mp4) | [notes](videos/2026-12-29-smalls.md) |
 | 2026-12-28 | The German Who Asked The Enemy For Help 🏰 | [watch](videos/2026-12-28-castle-itter.mp4) | [notes](videos/2026-12-28-castle-itter.md) |
 | 2026-12-27 | The Cannibal Nobody Believed 🪓 | [watch](videos/2026-12-27-pearce.mp4) | [notes](videos/2026-12-27-pearce.md) |
-| 2026-12-26 | The Nazi Saboteur The FBI Didn't Believe ☎️ | [watch](videos/2026-12-26-dasch-saboteur.mp4) | [notes](videos/2026-12-26-dasch-saboteur.md) |
+| 2026-12-26 | The Nazi Saboteur The FBI Didn't Believe ☎️ | [FB](https://www.facebook.com/reel/1718294823260375/) · [IG](https://www.instagram.com/reel/DhiPfcUPiOk/) · [YT](https://www.youtube.com/watch?v=38vmPqEapVI) | [notes](videos/2026-12-26-dasch-saboteur.md) |
 | 2026-12-26 | The Diver Locked In With His Own Bomb 💣 | [FB](https://www.facebook.com/reel/1195127336774534/) · [IG](https://www.instagram.com/reel/DhhLSP3J19e/) · [YT](https://www.youtube.com/watch?v=1l8E6gI1Ki8) | [notes](videos/2026-12-26-valiant-frogman.md) |
 | 2026-12-25 | The Dead Prince Who Became Tsar 👑 | [IG](https://www.instagram.com/reel/DhemcKmp8kf/) · [YT](https://www.youtube.com/watch?v=GTBTwqT64W8) | [notes](videos/2026-12-25-false-dmitry.md) |
 | 2026-12-25 | The Raft They Let Go 🌊 | [IG](https://www.instagram.com/reel/DhcBqPdSu-T/) · [YT](https://www.youtube.com/watch?v=0AN7FbxgHvM) | [notes](videos/2026-12-25-medusa-raft.md) |

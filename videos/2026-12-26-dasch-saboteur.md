@@ -29,3 +29,8 @@ fbi.gov returned 403, so its page was not read; the claims rest on the sources b
 - DASCH: "Forget what you've seen here." (reported)
 - DASCH: "I'm turning us in." (invented wording of the reported conversation)
 - AGENT: "Yesterday, Napoleon called." (reported)
+
+Posted:
+- facebook: https://www.facebook.com/reel/1718294823260375/
+- instagram: https://www.instagram.com/reel/DhiPfcUPiOk/
+- youtube: https://www.youtube.com/watch?v=38vmPqEapVI
